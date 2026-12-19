@@ -1,2 +1,2 @@
 pillow==12.3.0
-qrcode==8.2
+qrcode==8.3
